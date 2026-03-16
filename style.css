@@ -1,0 +1,132 @@
+/* Reset */
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container */
+.main{
+    width:100%;
+}
+
+/* Navbar section with banner background */
+.navbar{
+    background-image:url("assests/banner.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    height:100vh;
+    color:white;
+}
+
+/* Header (logo + nav) */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+}
+
+/* Logo */
+.header img{
+    width:60px;
+    height:60px;
+}
+
+/* Navigation menu */
+.navlist{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.navlist li{
+    cursor:pointer;
+    font-size:18px;
+}
+
+.navlist li:hover{
+    color:red;
+}
+
+/* Banner section */
+.banner{
+    height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding: 20px;
+   
+}
+
+/* Banner text */
+.paragraph p:first-child{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.paragraph p:last-child{
+    font-size:40px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* Buttons */
+.btn{
+    margin-top:20px;
+}
+
+.btn button{
+    padding:12px 25px;
+    border:none;
+    margin:10px;
+    font-size:16px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.btn button:first-child{
+    background:#ff7b00;
+    color:white;
+}
+
+.btn button:last-child{
+    background:white;
+    color:black;
+}
+
+.btn button:hover{
+    opacity:0.8;
+}
+
+/* Biscuit section */
+.biscuit{
+    width:250px;
+    border:1px solid #ddd;
+    padding:15px;
+    margin:40px auto;
+    text-align:center;
+    border-radius:10px;
+}
+
+/* Biscuit image */
+.biscuitImage img{
+    width:100%;
+}
+
+/* Price and title */
+.biscuitPrice{
+    margin-top:10px;
+}
+
+/* Add button */
+.biscuitPrice button{
+    padding:8px 15px;
+    background:#ff7b00;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
